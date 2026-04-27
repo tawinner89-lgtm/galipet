@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx expo *)",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(node node_modules/expo/bin/cli.js --version)",
+      "Bash(npm show *)",
+      "Bash(node -e \"const d=JSON.parse\\(require\\('fs'\\).readFileSync\\('/dev/stdin','utf8'\\)\\); const v54=d.filter\\(v=>v.startsWith\\('54.'\\)\\); console.log\\(v54.slice\\(-5\\).join\\('\\\\n'\\)\\)\")",
+      "Bash(node *)",
+      "Bash(xargs grep *)",
+      "Bash(npx react-native *)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
